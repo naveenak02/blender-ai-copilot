@@ -1,21 +1,21 @@
-# 🧠 Blender AI Copilot (Local, No API Cost)
+#  Blender AI Copilot (Local, No API Cost)
 
 Control Blender using natural language powered by local LLM (Ollama).
 
-## 🚀 Features
+##  Features
 
 * Create 3D objects using text prompts
 * Multi-step AI command execution
 * Blender UI panel integration
 * Local AI (no API cost)
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 * Blender Python API (`bpy`)
 * Ollama (qwen:4b)
 * Python (`requests`)
 
-## 💡 Example
+##  Example
 
 Prompt:
 create a cube and light
@@ -23,7 +23,7 @@ create a cube and light
 Result:
 Cube + Light added in Blender
 
-## ▶️ Setup
+##  Setup
 
 1. Install Ollama
 
@@ -34,11 +34,11 @@ Cube + Light added in Blender
 
 4. Run ai_panel.py
 
-## 🙌 Inspiration
+## Inspiration
 
 Inspired by Siddharth Ahuja’s idea of connecting AI with Blender.
 
-## 🔥 Future Improvements
+## Future Improvements
 
 * Better AI accuracy
 * Scene awareness
